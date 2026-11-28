@@ -1,0 +1,20 @@
+{
+  "name": "inputbay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "USB keyboard, mouse and gamepad manager for Moonlight on LG webOS TVs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "bash scripts/dev.sh check",
+    "check": "bash scripts/dev.sh check",
+    "package": "bash scripts/dev.sh package",
+    "release": "bash scripts/dev.sh release",
+    "deploy": "bash scripts/dev.sh deploy",
+    "launch": "bash scripts/dev.sh launch",
+    "inspect": "bash scripts/dev.sh inspect",
+    "tv:info": "bash scripts/dev.sh info",
+    "tv:ssh": "bash scripts/dev.sh ssh"
+  }
+}

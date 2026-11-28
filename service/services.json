@@ -1,0 +1,11 @@
+{
+  "id": "com.inputbay.app.service",
+  "description": "InputBay USB input service",
+  "services": [{
+    "name": "com.inputbay.app.service",
+    "commands": [
+      {"name":"list"}, {"name":"test"}, {"name":"inspect"},
+      {"name":"learn"}, {"name":"enable"}, {"name":"driver"}, {"name":"undo"}, {"name":"watch"}, {"name":"status"}
+    ]
+  }]
+}

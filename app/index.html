@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InputBay</title><link rel="stylesheet" href="hid.css"></head>
+<body><main><header><h1>InputBay</h1><span>USB input manager for Moonlight</span></header>
+<section id="setup" class="setup" hidden><h2>One-time setup</h2>
+<p>InputBay needs permission to read USB input devices and to apply profiles to Moonlight.
+Setup uses Homebrew Channel's root access once to register InputBay's service; the service
+itself then runs as Moonlight's app user, not as root.</p>
+<p>Before continuing, make sure Homebrew Channel has root access and Moonlight has been opened at least once.</p>
+<button id="runsetup">Run setup</button><p id="setupmsg" aria-live="polite"></p></section>
+<div class="layout" id="layout" hidden><section class="devices"><h2>USB devices</h2><div id="devices"></div>
+<button id="refresh">Refresh devices</button></section>
+<section class="detail"><h2 id="name">Select a device</h2><p id="status" role="status">Checking USB ports…</p>
+<p id="identity"></p><div id="interfaces"></div><div class="actions">
+<button id="test">Test input</button><button id="enable">Enable for Moonlight</button>
+<button id="remap">Map controls</button><button id="driver">Driver: SDL HIDAPI</button>
+<button id="undo">Remove profile</button>
+<button id="launch">Open Moonlight</button></div>
+<div id="mapping" hidden><label for="control">Control to map</label>
+<select id="control"></select>
+<button id="learn">Capture input</button><button id="invert">Invert captured axis</button>
+<button id="save">Save mapping</button><button id="cancel">Cancel</button></div>
+<p id="feedback" aria-live="polite"></p><pre id="activity"></pre></section></div>
+</main><script src="webOSTVjs-1.2.13/webOSTV.js"></script><script src="build-info.js"></script><script src="hid.js"></script></body></html>

@@ -1,0 +1,10 @@
+{
+  "id": "com.inputbay.app",
+  "version": "0.1.0",
+  "vendor": "InputBay",
+  "type": "web",
+  "main": "index.html",
+  "title": "InputBay",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png"
+}
